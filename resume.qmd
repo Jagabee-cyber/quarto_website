@@ -1,0 +1,5 @@
+---
+title: "Zach's Super Awesome Resume"
+---
+
+{{< pdf Files/Zachary_Wang_Bain_Resume.pdf width=100% height=800 >}}

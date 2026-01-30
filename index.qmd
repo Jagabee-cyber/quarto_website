@@ -1,0 +1,13 @@
+---
+title: "Zachary Wang"
+image: "Files/headshot.jpg"
+about:
+  template: jolla
+  links: 
+    - icon: envelope
+      href: mailto:zacharywang405@gmail.com
+    - icon: linkedin
+      href: https://www.linkedin.com/in/zachzwang
+---
+
+# Welcome to my website!
